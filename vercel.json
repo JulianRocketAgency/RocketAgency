@@ -1,26 +1,41 @@
 {
-  "cleanUrls": true,
+  "cleanUrls": false,
   "trailingSlash": false,
   "rewrites": [
     {
-      "source": "/openai-business-profile-457570786f9bf9a07a0595d29f1464e9a972edb8f10d53c9950e448c66c0ad68.html",
-      "destination": "/verificatie/openai-business-profile"
+      "source": "/diensten",
+      "destination": "/diensten.html"
+    },
+    {
+      "source": "/over",
+      "destination": "/over.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog.html"
+    },
+    {
+      "source": "/ai-agents-2025",
+      "destination": "/ai-agents-2025.html"
+    },
+    {
+      "source": "/llm-code-generatie-python",
+      "destination": "/llm-code-generatie-python.html"
+    },
+    {
+      "source": "/rag-kennisbanken-praktijk",
+      "destination": "/rag-kennisbanken-praktijk.html"
     },
     {
       "source": "/blog/:slug",
-      "destination": "/blog/:slug"
+      "destination": "/blog/:slug.html"
     }
   ],
   "headers": [
-    {
-      "source": "/verificatie/openai-business-profile",
-      "headers": [
-        {
-          "key": "Content-Type",
-          "value": "text/html; charset=utf-8"
-        }
-      ]
-    },
     {
       "source": "/img/(.*)",
       "headers": [
