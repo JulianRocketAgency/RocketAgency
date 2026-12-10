@@ -1,67 +1,21 @@
 {
-  "cleanUrls": false,
+  "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    {
-      "source": "/diensten",
-      "destination": "/diensten.html"
-    },
-    {
-      "source": "/over",
-      "destination": "/over.html"
-    },
-    {
-      "source": "/contact",
-      "destination": "/contact.html"
-    },
-    {
-      "source": "/blog",
-      "destination": "/blog.html"
-    },
-    {
-      "source": "/ai-agents-2025",
-      "destination": "/ai-agents-2025.html"
-    },
-    {
-      "source": "/llm-code-generatie-python",
-      "destination": "/llm-code-generatie-python.html"
-    },
-    {
-      "source": "/rag-kennisbanken-praktijk",
-      "destination": "/rag-kennisbanken-praktijk.html"
-    },
-    {
-      "source": "/blog/:slug",
-      "destination": "/blog/:slug.html"
-    }
+    { "source": "/blog/:slug", "destination": "/blog/:slug" }
   ],
   "headers": [
     {
       "source": "/img/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=2592000"
-        }
-      ]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
     },
     {
       "source": "/css/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=604800"
-        }
-      ]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
     },
     {
       "source": "/js/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=604800"
-        }
-      ]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
     }
   ]
 }
